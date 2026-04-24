@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Giới thiệu & Đăng ký</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-inner">
+            <div class="logo">Nội<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#intro">Giới thiệu</a></li>
+                <li><a href="#register">Đăng ký</a></li>
+                <li><a href="#products">Sản phẩm</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========== SECTION 1: INTRODUCTION ========== -->
+    <section class="hero" id="intro">
+        <div class="container">
+            <div class="hero-meta">
+                <span>Portfolio / 2026</span>
+                <span>Hà Nội, Việt Nam</span>
+            </div>
+
+            <div class="hero-grid">
+                <div>
+                    <h1 class="hero-title">
+                        Xin chào,<br>
+                        tôi là <em>Lê Thành Nội</em><br>
+                        <span class="outline">Lập trình viên</span>
+                    </h1>
+                    <p class="hero-description">
+                        Tôi là một <strong>Front-end Developer</strong> với niềm đam mê tạo ra những trải nghiệm web đẹp mắt và thân thiện với người dùng. Tôi yêu thích sự kết hợp giữa nghệ thuật thiết kế và công nghệ lập trình, luôn tìm kiếm cách biến những ý tưởng thành sản phẩm thực tế.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Thông tin</h3>
+                    <ul class="info-list">
+                        <li>
+                            <span class="label">Họ tên</span>
+                            <span class="value">Lê Thành Nội</span>
+                        </li>
+                        <li>
+                            <span class="label">Năm sinh</span>
+                            <span class="value">1992</span>
+                        </li>
+                        <li>
+                            <span class="label">Vị trí</span>
+                            <span class="value">Front-end Dev</span>
+                        </li>
+                        <li>
+                            <span class="label">Kinh nghiệm</span>
+                            <span class="value">3 năm</span>
+                        </li>
+                        <li>
+                            <span class="label">Email</span>
+                            <span class="value">thanhnoihaui@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="skills">
+                    <span class="skill-tag filled">HTML5</span>
+                    <span class="skill-tag filled">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Vue.js</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Node.js</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION 2: REGISTRATION FORM ========== -->
+    <section class="form-section" id="register">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">— 02 / Khóa học</span>
+            </div>
+
+            <div class="form-grid">
+                <div class="form-intro">
+                    <h2 class="section-title">Đăng ký<br><em>học ngay</em></h2>
+                    <p class="form-intro-text">
+                        Điền thông tin bên dưới để đăng ký tham gia các khóa học lập trình chất lượng. Chúng tôi sẽ liên hệ lại với bạn trong vòng 24 giờ.
+                    </p>
+                    <ul class="form-features">
+                        <li>Giảng viên giàu kinh nghiệm thực chiến</li>
+                        <li>Học phí ưu đãi, hỗ trợ trả góp</li>
+                        <li>Cam kết việc làm sau tốt nghiệp</li>
+                        <li>Lớp học nhỏ, tương tác cao</li>
+                    </ul>
+                </div>
+
+                <form class="registration-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group row">
+                        <div>
+                            <label for="fullname">Họ và tên <span class="required">*</span></label>
+                            <input type="text" id="fullname" name="fullname" placeholder="Nguyễn Văn A" required>
+                        </div>
+                        <div>
+                            <label for="birthday">Ngày sinh</label>
+                            <input type="date" id="birthday" name="birthday">
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <div>
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div>
+                            <label for="phone">Số điện thoại <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="09xx xxx xxx" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Khóa học quan tâm <span class="required">*</span></label>
+                        <select id="course" name="course" required>
+                            <option value="">— Chọn khóa học —</option>
+                            <option value="html-css">HTML & CSS từ cơ bản đến nâng cao</option>
+                            <option value="javascript">JavaScript chuyên sâu</option>
+                            <option value="react">React.js thực chiến</option>
+                            <option value="fullstack">Fullstack MERN</option>
+                            <option value="uiux">UI/UX Design</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Hình thức học <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-option">
+                                <input type="radio" name="mode" value="online" checked>
+                                <span>Online — Học qua Zoom, linh hoạt thời gian</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="mode" value="offline">
+                                <span>Offline — Học trực tiếp tại trung tâm</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="mode" value="hybrid">
+                                <span>Hybrid — Kết hợp online và offline</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Lời nhắn thêm</label>
+                        <textarea id="message" name="message" placeholder="Câu hỏi hoặc yêu cầu đặc biệt..."></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <label for="agree">Tôi đồng ý với điều khoản và chính sách bảo mật</label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Gửi đăng ký →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION 3: PRODUCTS ========== -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="products-header">
+                <div>
+                    <span class="section-number">— 03 / Catalog</span>
+                    <h2 class="section-title products-title">Danh sách <em>sản phẩm</em></h2>
+                </div>
+                <div class="products-filter">
+                    <button class="filter-btn active">Tất cả</button>
+                    <button class="filter-btn">Mới</button>
+                    <button class="filter-btn">Bán chạy</button>
+                </div>
+            </div>
+
+            <div class="products-table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Mã SP</th>
+                            <th>Sản phẩm</th>
+                            <th>Danh mục</th>
+                            <th>Tồn kho</th>
+                            <th>Giá</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="product-id">#SP001</td>
+                            <td>
+                                <span class="product-name">Laptop Dell XPS 15</span>
+                                <span class="product-desc">Intel i7, 16GB RAM, 512GB SSD</span>
+                            </td>
+                            <td><span class="badge electronics">Điện tử</span></td>
+                            <td><span class="stock in-stock">● Còn 24</span></td>
+                            <td class="price">32.900.000₫</td>
+                        </tr>
+                        <tr>
+                            <td class="product-id">#SP002</td>
+                            <td>
+                                <span class="product-name">Áo khoác bomber</span>
+                                <span class="product-desc">Chất liệu vải dù chống nước</span>
+                            </td>
+                            <td><span class="badge fashion">Thời trang</span></td>
+                            <td><span class="stock low-stock">● Còn 5</span></td>
+                            <td class="price">890.000₫</td>
+                        </tr>
+                        <tr>
+                            <td class="product-id">#SP003</td>
+                            <td>
+                                <span class="product-name">Sách "Clean Code"</span>
+                                <span class="product-desc">Robert C. Martin, bìa cứng</span>
+                            </td>
+                            <td><span class="badge book">Sách</span></td>
+                            <td><span class="stock in-stock">● Còn 48</span></td>
+                            <td class="price">350.000₫</td>
+                        </tr>
+                        <tr>
+                            <td class="product-id">#SP004</td>
+                            <td>
+                                <span class="product-name">Đèn bàn Muji</span>
+                                <span class="product-desc">LED cảm ứng, 3 mức sáng</span>
+                            </td>
+                            <td><span class="badge home">Gia dụng</span></td>
+                            <td><span class="stock out-stock">● Hết hàng</span></td>
+                            <td class="price">1.290.000₫</td>
+                        </tr>
+                        <tr>
+                            <td class="product-id">#SP005</td>
+                            <td>
+                                <span class="product-name">Tai nghe Sony WH-1000XM5</span>
+                                <span class="product-desc">Chống ồn chủ động, pin 30h</span>
+                            </td>
+                            <td><span class="badge electronics">Điện tử</span></td>
+                            <td><span class="stock in-stock">● Còn 12</span></td>
+                            <td class="price">7.490.000₫</td>
+                        </tr>
+                        <tr>
+                            <td class="product-id">#SP006</td>
+                            <td>
+                                <span class="product-name">Giày sneaker trắng</span>
+                                <span class="product-desc">Da tổng hợp, size 38-43</span>
+                            </td>
+                            <td><span class="badge fashion">Thời trang</span></td>
+                            <td><span class="stock in-stock">● Còn 30</span></td>
+                            <td class="price">650.000₫</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            © 2026 <span>Minh.Portfolio</span> — Made with HTML & CSS
+        </div>
+    </footer>
+
+    <script>
+        // Form submit handler
+        function handleSubmit(e) {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const data = Object.fromEntries(formData);
+            alert('Đăng ký thành công!\n\nHọ tên: ' + data.fullname + '\nEmail: ' + data.email + '\nKhóa học: ' + data.course);
+            e.target.reset();
+        }
+
+        // Filter buttons
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
